@@ -1,0 +1,54 @@
+.post-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(23, 96, 63, 0.12);
+}
+
+.post-card-title {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  color: var(--text);
+  text-transform: capitalize;
+}
+
+.post-card-description {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  flex: 1;
+}
+
+.post-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+
+.post-card-author {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.post-card-link {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.post-card-link:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
